@@ -22,6 +22,7 @@ Open the live web app, upload your `.csv` / `.tsv` / `.txt` file, and download t
 
 ## Quick Start (CLI)
 
+
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/reetikeshari274-dotcom/csv-data-cleaner.git](https://github.com/reetikeshari274-dotcom/csv-data-cleaner.git)
